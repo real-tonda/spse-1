@@ -1,4 +1,4 @@
-// originalConsoleLog is AI generated code
+// originalConsoleLog je vygenerovaný kód od AI jako QOL feature
 // Override console.log to display output on the page
 const originalConsoleLog = console.log;
 const consoleOutput = document.getElementById('console-output');
